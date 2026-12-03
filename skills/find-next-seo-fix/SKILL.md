@@ -38,7 +38,7 @@ Rank candidates by impressions and room to move up. Pick one page and one primar
 
 ## 5. Check the choice with paid tools
 
-Before the first paid call, state the expected total once, for example: "The paid checks use about 21 CalmSEO credits (15 for search volume, 1 for the live SERP, 5 for the page audit), or 16 if I read the page from your source code." Ask the user to confirm and wait for their answer before any paid call, unless they already approved these paid checks earlier in the conversation.
+Before the first paid call, state the expected total once, for example: "The paid checks use about 21 CalmSEO credits (15 for search volume, 1 for the live SERP, 5 for the page audit), or 16 if I read the page from your source code." Then run them without waiting for approval, unless this task will spend more than 50 credits in total (for example, when checking several sites); in that case, ask first.
 
 For location_name, use the country that sends the page most of its impressions (query_gsc_search_analytics with dimensions ["country"] and a page filter, free).
 
@@ -48,7 +48,7 @@ For location_name, use the country that sends the page most of its impressions (
 
 Before recommending content changes, read the page's current body content: from the source code if it is open in this session, otherwise with a web fetch tool if you have one. audit_page does not return the body text.
 
-If a paid call fails because the account is out of credits, continue with the free data. Tell the user what that step would have added, and share the upgrade_url from the error.
+If a paid call fails because the account is out of credits, continue with the free data. Tell the user what that step would have added, and share the buy_credits_url from the error so they can buy credits in one checkout.
 
 ## 6. Give the fix
 
