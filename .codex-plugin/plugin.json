@@ -1,0 +1,50 @@
+{
+  "name": "calmseo",
+  "version": "1.1.0",
+  "description": "SEO skills backed by your real Google Search Console data and live SERPs: find your next SEO fix, Search Console reports, CTR title rewrites, content refreshes, cannibalization, indexing checks, keyword research, content briefs, competitor keyword gaps, and backlink gaps for link building.",
+  "author": {
+    "name": "CalmSEO",
+    "url": "https://calmseo.com"
+  },
+  "homepage": "https://calmseo.com",
+  "repository": "https://github.com/calm-seo/seo-skills",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "seo-skills",
+    "google-search-console",
+    "keyword-research",
+    "serp",
+    "backlinks",
+    "link-building",
+    "content-marketing",
+    "technical-seo",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "CalmSEO",
+    "shortDescription": "SEO skills powered by your real Google Search Console data and live SERPs.",
+    "longDescription": "Connect Google Search Console for free and run compact keyword research, live SERP checks, backlink gap analysis, and on-page SEO audits directly from your AI assistant.\n\nIncludes 10 skills: find-next-seo-fix, search-console-report, ctr-title-rewrite, content-refresh, keyword-cannibalization, indexing-check, keyword-research, content-brief, competitor-keyword-gap, and backlink-gap.",
+    "developerName": "CalmSEO",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Google Search Console",
+      "Keyword research",
+      "Competitor and backlink analysis",
+      "Technical and on-page SEO"
+    ],
+    "websiteURL": "https://calmseo.com",
+    "privacyPolicyURL": "https://calmseo.com/privacy-policy",
+    "termsOfServiceURL": "https://calmseo.com/terms-and-conditions",
+    "defaultPrompt": [
+      "Find the one SEO fix most likely to bring my site more Google clicks.",
+      "Give me a Search Console report on what moved in Google over the last 28 days.",
+      "Find pages with low CTR for their position and rewrite their titles."
+    ],
+    "supportURL": "https://calmseo.com/support",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}
