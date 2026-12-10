@@ -24,12 +24,12 @@ Use the country that sends the site the most impressions (dimensions ["country"]
 
 ## 3. Read the SERP (paid)
 
-Before the first paid call, state the total, for example: "The brief uses about 16 CalmSEO credits (1 for the live SERP, 15 for search volume on the keyword and up to 20 variants)." Ask the user to confirm and wait, unless they already approved it earlier in the conversation.
+Before the first paid call, state the expected total once, for example: "The brief uses about 16 CalmSEO credits (1 for the live SERP, 15 for search volume on the keyword and up to 20 variants)." Then run the calls without waiting for approval. Ask the user first only before a planned batch of calls that would spend more than 50 credits, or more than half of their remaining credits.
 
-- Call search_serp with depth 10 for the target keyword.
+- Call search_serp with depth 10 for the target keyword. If a close variant may have a different intent, add it to the same call: up to 4 keywords at depth 10 cost 1 credit.
 - Call get_keyword_search_volume once with the target keyword and up to 20 close variants. Volume decides which wording leads the title and H1.
 
-If a paid call fails because the account is out of credits, continue with what you have and share the upgrade_url from the error.
+If a paid call fails because the account is out of credits, continue with what you have and share the buy_credits_url from the error so the user can buy credits in one checkout.
 
 ## 4. Study what ranks
 

@@ -38,13 +38,13 @@ Rank candidates by impressions and room to move up. Pick one page and one primar
 
 ## 5. Check the choice with paid tools
 
-Before the first paid call, state the expected total once, for example: "The paid checks use about 21 CalmSEO credits (15 for search volume, 1 for the live SERP, 5 for the page audit), or 16 if I read the page from your source code." Then run them without waiting for approval, unless this task will spend more than 50 credits in total (for example, when checking several sites); in that case, ask first.
+Before the first paid call, state the expected total once, for example: "The paid checks use about 17 CalmSEO credits (15 for search volume, 1 for the live SERP, 1 for the page audit), or 16 if I read the page from your source code." Then run them without waiting for approval. Ask the user first only before a planned batch of calls that would spend more than 50 credits, or more than half of their remaining credits. That can happen when checking several sites.
 
 For location_name, use the country that sends the page most of its impressions (query_gsc_search_analytics with dimensions ["country"] and a page filter, free).
 
 - get_keyword_search_volume: one batched call with the target query and the top candidate queries for the page (up to 20). Volume shows which wording to use in the title and H1. 15 credits.
 - search_serp with depth 10 for the target query. Note the search intent, the kinds of pages that rank, and what the top titles promise. 1 credit.
-- audit_page for the page URL to read its current title, meta description, H1, canonical, and status code. Skip this when you can read the page's source in the current project, and say so. 5 credits.
+- audit_page for the page URL to read its current title, meta description, H1, canonical, and status code. Skip this when you can read the page's source in the current project, and say so. 1 credit.
 
 Before recommending content changes, read the page's current body content: from the source code if it is open in this session, otherwise with a web fetch tool if you have one. audit_page does not return the body text.
 

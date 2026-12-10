@@ -6,7 +6,7 @@ argument-hint: "[competitor domain]"
 
 # Competitor keyword gap
 
-Compare what a competitor ranks for with what the site gets from Search Console, and find the gaps worth closing. The site's own data is free. Competitor rankings cost 5 CalmSEO credits per competitor for up to 100 keywords, or 20 for up to 1,000.
+Compare what a competitor ranks for with what the site gets from Search Console, and find the gaps worth closing. The site's own data is free. Competitor rankings cost 4 CalmSEO credits per competitor for up to 100 keywords, 7 for up to 250, or 20 for up to 1,000.
 
 If the CalmSEO tools are not available, ask the user to connect the CalmSEO MCP server (https://mcp.calmseo.com/mcp) and stop.
 
@@ -14,7 +14,7 @@ Large results: when a result is too large for the chat, CalmSEO returns a short 
 
 ## 1. Pick the competitors
 
-Use the domains the user named, up to three. If the user is not sure who competes in search, offer one search_serp call (depth 10, 1 credit) for the site's main keyword and pick the domains that rank. Search competitors are often different from business competitors.
+Use the domains the user named, up to three. If the user is not sure who competes in search, run one search_serp call (depth 10) with the site's main keyword, or up to four main keywords together for the same 1 credit, and pick the domains that rank. Search competitors are often different from business competitors.
 
 ## 2. Get the site's own queries (free)
 
@@ -24,11 +24,11 @@ Use the domains the user named, up to three. If the user is not sure who compete
 
 ## 3. Get the competitor's rankings (paid)
 
-Before the first paid call, state the total, for example: "Ranked keywords for 2 competitors cost 10 CalmSEO credits (up to 100 keywords each), or 40 for up to 1,000 each." Ask the user to confirm and wait, unless they already approved it earlier in the conversation. Suggest starting with 100 per competitor and going deeper only if the first pass is useful.
+Before the first paid call, state the expected total once, for example: "Ranked keywords for 2 competitors cost 8 CalmSEO credits (up to 100 keywords each), or 40 for up to 1,000 each." Then run the calls without waiting for approval. Ask the user first only before a planned batch of calls that would spend more than 50 credits, or more than half of their remaining credits. Start with 100 per competitor and go deeper only if the first pass is useful.
 
 Call get_ranked_keywords with target set to the competitor's domain (no https:// or www), the location, and the agreed limit. To study one competitor page, pass its URL as target instead.
 
-If a paid call fails because the account is out of credits, stop and share the upgrade_url from the error. This workflow needs the competitor data.
+If a paid call fails because the account is out of credits, stop and share the buy_credits_url from the error so the user can buy credits in one checkout. This workflow needs the competitor data.
 
 ## 4. Find the gaps
 

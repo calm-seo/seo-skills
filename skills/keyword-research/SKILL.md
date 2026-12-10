@@ -6,7 +6,7 @@ argument-hint: "[site or seed keywords]"
 
 # Keyword research
 
-Turn a few seed keywords into a prioritized keyword map, where each group of keywords belongs to one page. Search Console steps are free. The keyword data usually costs 15 to 25 CalmSEO credits, plus 1 credit for each SERP check.
+Turn a few seed keywords into a prioritized keyword map, where each group of keywords belongs to one page. Search Console steps are free. Keyword ideas cost 5 CalmSEO credits for up to 50, or 8 for up to 250. SERP checks cost 1 credit for every 4 keywords sent together in one call.
 
 If the CalmSEO tools are not available, ask the user to connect the CalmSEO MCP server (https://mcp.calmseo.com/mcp) and stop.
 
@@ -29,11 +29,11 @@ This shows which topics the site already ranks for and how strong it is. A site 
 
 ## 3. Expand the seeds (paid)
 
-Before the first paid call, state the total, for example: "Keyword ideas for these seeds cost 15 CalmSEO credits for up to 50 ideas, or 25 for up to 250. Checking the SERP for 3 unclear groups adds 3 credits." Ask the user to confirm and wait, unless they already approved it earlier in the conversation.
+Before the first paid call, state the expected total once, for example: "Keyword ideas for these seeds cost 5 CalmSEO credits for up to 50 ideas, or 8 for up to 250. Checking the SERP for 3 unclear pairs (6 keywords in one call) adds 2 credits." Then run the calls without waiting for approval. Ask the user first only before a planned batch of calls that would spend more than 50 credits, or more than half of their remaining credits.
 
 Call find_keyword_ideas with the seeds, the location, limit 50 (or 250 for a broad topic), and include_serp_info true. Each idea comes with search volume, keyword difficulty, CPC, and the SERP features shown.
 
-If a paid call fails because the account is out of credits, continue with the Search Console data and share the upgrade_url from the error.
+If a paid call fails because the account is out of credits, continue with the Search Console data and share the buy_credits_url from the error so the user can buy credits in one checkout.
 
 ## 4. Filter
 
@@ -48,7 +48,7 @@ Drop ideas that:
 
 One group is one page. Keywords belong in the same group when the same page could rank for all of them: same intent, same kind of result. Name each group by its main keyword, the one with the most volume that still fits.
 
-When two keywords could go either way, call search_serp with depth 10 for each (1 credit each). If their top 10 results share about four or more URLs, they belong on one page.
+When two keywords could go either way, check them with search_serp at depth 10. Put every keyword you need to compare in one call: up to 4 keywords cost 1 credit, and 10 cost 3. If their top 10 results share about four or more URLs, they belong on one page.
 
 ## 6. Map groups to pages
 

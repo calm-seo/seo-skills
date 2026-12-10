@@ -6,7 +6,7 @@ argument-hint: "[site or page URL]"
 
 # Refresh a decaying page
 
-Find a page that is losing Google clicks, work out why, and update it so it can win back its rankings. Search Console steps are free. The SERP check costs about 1 to 2 CalmSEO credits.
+Find a page that is losing Google clicks, work out why, and update it so it can win back its rankings. Search Console steps are free. The SERP check costs 1 CalmSEO credit.
 
 If the CalmSEO tools are not available, ask the user to connect the CalmSEO MCP server (https://mcp.calmseo.com/mcp) and stop.
 
@@ -30,13 +30,13 @@ If the user named a page, use it. Otherwise call query_gsc_search_analytics with
 
 ## 4. Check what outranks it (paid)
 
-Before the first paid call, state the total, for example: "Checking the live SERP for the 2 main lost queries costs 2 CalmSEO credits (search_serp, depth 10)." Ask the user to confirm and wait, unless they already approved it earlier in the conversation.
+Before the first paid call, state the expected total once, for example: "Checking the live SERP for the 2 main lost queries in one search_serp call (depth 10) costs 1 CalmSEO credit." Then run the calls without waiting for approval. Ask the user first only before a planned batch of calls that would spend more than 50 credits, or more than half of their remaining credits.
 
 - For location_name, use the country that sends the page most impressions (query_gsc_search_analytics with dimensions ["country"] and a page filter, free).
-- Call search_serp with depth 10 for the one or two queries that lost the most clicks.
+- Call search_serp once with depth 10 and the one or two queries that lost the most clicks together.
 - Note the search intent, the kinds of pages that rank, how fresh they are, and what the top titles promise.
 
-If a paid call fails because the account is out of credits, continue with the free data and share the upgrade_url from the error.
+If a paid call fails because the account is out of credits, continue with the free data and share the buy_credits_url from the error so the user can buy credits in one checkout.
 
 ## 5. Compare the content
 

@@ -19,24 +19,24 @@
 
 Most SEO prompts ask an AI to guess. These skills make your agent look first: which pages get impressions, which queries slipped, what Google ranks today, and how many people search for it. Then they end in a concrete change, usually an edit to your codebase that you approve.
 
-Each skill is a plain Markdown `SKILL.md` that runs on the [CalmSEO MCP server](https://calmseo.com). Search Console tools are free. Live SERP, keyword, backlink, and audit tools use CalmSEO credits, and every skill tells you the cost and waits for your OK before spending any.
+Each skill is a plain Markdown `SKILL.md` that runs on the [CalmSEO MCP server](https://calmseo.com). Search Console tools are free. Live SERP, keyword, backlink, and audit tools use CalmSEO credits. Every skill tells you the expected cost, runs paid checks without asking, and asks you first only before a planned batch that would spend more than 50 credits, or more than half of your remaining credits.
 
 ## Skills
 
 | Skill | What it does | Cost |
 | --- | --- | --- |
-| [`find-next-seo-fix`](skills/find-next-seo-fix/SKILL.md) | Picks the one page and query most likely to bring more clicks, then gives the exact title, meta description, H1, and content changes | About 16 to 21 credits |
+| [`find-next-seo-fix`](skills/find-next-seo-fix/SKILL.md) | Picks the one page and query most likely to bring more clicks, then gives the exact title, meta description, H1, and content changes | About 16 to 17 credits |
 | [`search-console-report`](skills/search-console-report/SKILL.md) | Plain-English report of what changed in Google, why, and the next three actions | Free |
-| [`ctr-title-rewrite`](skills/ctr-title-rewrite/SKILL.md) | Finds pages with low CTR for their position and rewrites their titles and meta descriptions in your code | Free, plus 1 credit per SERP check |
-| [`content-refresh`](skills/content-refresh/SKILL.md) | Finds a page losing traffic, checks what outranks it, and rewrites the weak sections | About 1 to 2 credits |
+| [`ctr-title-rewrite`](skills/ctr-title-rewrite/SKILL.md) | Finds pages with low CTR for their position and rewrites their titles and meta descriptions in your code | Free, plus 1 to 2 credits for optional SERP checks |
+| [`content-refresh`](skills/content-refresh/SKILL.md) | Finds a page losing traffic, checks what outranks it, and rewrites the weak sections | 1 credit |
 | [`keyword-cannibalization`](skills/keyword-cannibalization/SKILL.md) | Finds queries where your own pages compete, and merges, redirects, or re-targets them | Free |
 | [`indexing-check`](skills/indexing-check/SKILL.md) | Inspects important URLs with the URL Inspection API and fixes noindex, canonical, robots.txt, and sitemap problems | Free |
-| [`keyword-research`](skills/keyword-research/SKILL.md) | Expands seeds into a keyword map grouped by intent and mapped to existing or new pages | About 15 to 25 credits |
+| [`keyword-research`](skills/keyword-research/SKILL.md) | Expands seeds into a keyword map grouped by intent and mapped to existing or new pages | About 5 to 11 credits |
 | [`content-brief`](skills/content-brief/SKILL.md) | Writes a brief for one keyword from the live SERP: intent, angle, outline, titles, and internal links | About 16 credits |
-| [`competitor-keyword-gap`](skills/competitor-keyword-gap/SKILL.md) | Finds keywords a competitor ranks for that you do not, and the pages to build | 5 to 20 credits per competitor |
-| [`backlink-gap`](skills/backlink-gap/SKILL.md) | Finds sites that link to your competitors but not to you, qualifies them, and returns a prioritized link building prospect list | About 5 to 30 credits |
+| [`competitor-keyword-gap`](skills/competitor-keyword-gap/SKILL.md) | Finds keywords a competitor ranks for that you do not, and the pages to build | 4 to 20 credits per competitor |
+| [`backlink-gap`](skills/backlink-gap/SKILL.md) | Finds sites that link to your competitors but not to you, qualifies them, and returns a prioritized link building prospect list | About 4 to 24 credits |
 
-New CalmSEO accounts start with free trial credits, enough for a full `find-next-seo-fix` run.
+New CalmSEO accounts start with 50 free trial credits, enough for two full `find-next-seo-fix` runs.
 
 ## Install
 
@@ -92,7 +92,9 @@ Every `SKILL.md` is readable Markdown. You can paste one into any chat app that 
 Yes. The skills call CalmSEO tools to read your Search Console data and run SERP, keyword, and backlink checks. Search Console tools are free.
 
 **What does a paid call cost?**
-A live SERP is 1 credit, a page audit is 5, search volume for up to 1,000 keywords is 15, keyword ideas are 15 to 50, and a competitor's ranked keywords are 5 to 20. A backlink summary is 5, and a backlink list or backlink gap is 5 for up to 100 rows or 15 for up to 1,000 (see [backlink tools](https://calmseo.com/backlink-mcp)). See [calmseo.com](https://calmseo.com) for plans.
+A live SERP call takes up to 10 keywords and costs 1 credit per 4 keywords (top 10 results each), so 1 to 4 keywords cost 1 credit. A page audit call takes up to 20 URLs and costs 1 credit per 20 basic audits. Search volume for up to 1,000 keywords is 15, keyword ideas are 5 to 22, and a competitor's ranked keywords are 4 to 20. A backlink summary is 4, and a backlink list or backlink gap is 4 for up to 100 rows or 10 for up to 1,000 (see [backlink tools](https://calmseo.com/backlink-mcp)). Repeating the same lookup is free for a while: up to 12 hours for SERPs, 24 hours for ranked keywords and backlinks, 7 days for keyword volume and ideas, and 1 hour for page audits.
+
+Plans are Lite at $10 a month for 500 credits, Pro at $39 for 2,500, and Agency at $79 for 6,000. Credit packs need no subscription: 400 credits for $10, 900 for $20, or 1,700 for $35. See [calmseo.com](https://calmseo.com) for details.
 
 **Will the agent change my site without asking?**
 No. Every skill presents its changes first and edits files only after you agree.

@@ -6,7 +6,7 @@ argument-hint: "[site or page URL]"
 
 # Rewrite titles for more clicks
 
-Find pages that already show up in Google but get fewer clicks than they should for their position, and write better title tags and meta descriptions for them. Search Console steps are free. The optional SERP checks cost 1 CalmSEO credit each.
+Find pages that already show up in Google but get fewer clicks than they should for their position, and write better title tags and meta descriptions for them. Search Console steps are free. The optional SERP checks cost 1 CalmSEO credit for every 4 queries sent together in one call.
 
 If the CalmSEO tools are not available, ask the user to connect the CalmSEO MCP server (https://mcp.calmseo.com/mcp) and stop.
 
@@ -40,17 +40,17 @@ Leave out pages where most impressions come from branded queries or from queries
 
 ## 4. Read the current titles
 
-Read the current title tag, meta description, and H1 from the source code when it is open in this session. Otherwise use a web fetch tool if you have one. Use audit_page (5 credits per page) only when neither works, and say so.
+Read the current title tag, meta description, and H1 from the source code when it is open in this session. Otherwise use a web fetch tool if you have one. Use audit_page only when neither works, and say so. Pass all those pages in one call: up to 20 URLs cost 1 credit.
 
 ## 5. Check the SERP (paid, optional)
 
-For the top three to five candidates, a live SERP shows what Google rewards for the main query. Before the first paid call, state the total, for example: "Checking the live SERP for 5 queries costs 5 CalmSEO credits (search_serp, depth 10)." Ask the user to confirm and wait for their answer, unless they already approved these checks earlier in the conversation.
+For the top three to five candidates, a live SERP shows what Google rewards for the main query. Send the main queries together in one search_serp call (depth 10), with one call per country if the pages' main countries differ. Before the first paid call, state the expected total once, for example: "Checking the live SERP for 5 queries in one call costs 2 CalmSEO credits (search_serp, depth 10)." Then run the calls without waiting for approval. Ask the user first only before a planned batch of calls that would spend more than 50 credits, or more than half of their remaining credits.
 
 For location_name, use the country that sends the page most impressions (query_gsc_search_analytics with dimensions ["country"] and a page filter, free).
 
 From each SERP, note what the top titles promise (a year, a number, "free", a format like "template" or "calculator", a comparison) and whether the page type matches the site's page. If the SERP is mostly a different kind of page, say that a title change alone will not fix it.
 
-If a paid call fails because the account is out of credits, continue without the SERP check and share the upgrade_url from the error.
+If a paid call fails because the account is out of credits, continue without the SERP check and share the buy_credits_url from the error so the user can buy credits in one checkout.
 
 ## 6. Write the new titles
 
