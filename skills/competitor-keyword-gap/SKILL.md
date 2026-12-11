@@ -26,7 +26,7 @@ Use the domains the user named, up to three. If the user is not sure who compete
 
 Before the first paid call, state the expected total once, for example: "Ranked keywords for 2 competitors cost 8 CalmSEO credits (up to 100 keywords each), or 40 for up to 1,000 each." Then run the calls without waiting for approval. Ask the user first only before a planned batch of calls that would spend more than 50 credits, or more than half of their remaining credits. Start with 100 per competitor and go deeper only if the first pass is useful.
 
-Call get_ranked_keywords with target set to the competitor's domain (no https:// or www), the location, and the agreed limit. To study one competitor page, pass its URL as target instead.
+Call get_ranked_keywords with target set to the competitor's domain (no https:// or www), the location, the agreed limit, and sort set to traffic, so the keywords that bring the competitor the most visits come first and a 100-row pass covers what matters. Use sort volume instead when the user wants the biggest searches regardless of how well the competitor ranks. To study one competitor page, pass its URL as target instead.
 
 If a paid call fails because the account is out of credits, stop and share the buy_credits_url from the error so the user can buy credits in one checkout. This workflow needs the competitor data.
 

@@ -31,7 +31,7 @@ This shows which topics the site already ranks for and how strong it is. A site 
 
 Before the first paid call, state the expected total once, for example: "Keyword ideas for these seeds cost 5 CalmSEO credits for up to 50 ideas, or 8 for up to 250. Checking the SERP for 3 unclear pairs (6 keywords in one call) adds 2 credits." Then run the calls without waiting for approval. Ask the user first only before a planned batch of calls that would spend more than 50 credits, or more than half of their remaining credits.
 
-Call find_keyword_ideas with the seeds, the location, limit 50 (or 250 for a broad topic), and include_serp_info true. Each idea comes with search volume, keyword difficulty, CPC, and the SERP features shown.
+Call find_keyword_ideas with the seeds, the location, limit 50 (or 250 for a broad topic), and include_serp_info true. Put the main seed first: the tool adds phrase-match suggestions (searches that contain the seed, plus the seed itself) for the first seed only, and topic ideas for all of them. If two seeds matter equally, run a second call with the other one first. Each idea comes with search volume, keyword difficulty, CPC, and the SERP features shown.
 
 If a paid call fails because the account is out of credits, continue with the Search Console data and share the buy_credits_url from the error so the user can buy credits in one checkout.
 
