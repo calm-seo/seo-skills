@@ -16,8 +16,8 @@ If you are working in a project folder and `seo-fixes.md` exists at its root, re
 
 ## 2. Pick the property and date window
 
-- Call list_gsc_sites. If the user named a site or page, match it to a property. If several properties fit, ask which one.
-- Search Console data is delayed by 2 to 3 days, so end the window 3 days before today. Use the 28 days ending on that date, and compare with the 28 days before them.
+- If the user named a site or page, pass its domain as site_url. Otherwise call list_gsc_sites, and if several properties fit, ask which one.
+- Without dates, the Search Console tools use the 28 days ending 3 days before today, since data is delayed by 2 to 3 days. Compare with the 28 days before them.
 - If the property has fewer than about 1,000 impressions in that window, use 90-day windows instead.
 - If the property has no impressions, say so and stop.
 
