@@ -72,6 +72,14 @@ Then connect the MCP server if you have not already:
 
 Finally, connect Google Search Console in your [CalmSEO dashboard](https://calmseo.com/app). CalmSEO asks Google for read-only access.
 
+## Data and external requests
+
+The skills use the [CalmSEO connector](https://mcp.calmseo.com/mcp) to request reports. CalmSEO reads the Google Search Console properties you authorize. Paid research sends the keywords, domains, or URLs needed for each lookup to DataForSEO through CalmSEO and can spend CalmSEO credits.
+
+Some skills also use your agent's web fetch tool to read public pages, sitemaps, search results, or competitor sites. The web fetch service receives the requested URL, and the destination site receives a request for that page. Only use public URLs without private query parameters or access tokens. You can ask your agent to skip web requests and use local files or content you provide instead.
+
+See the [CalmSEO privacy policy](https://calmseo.com/privacy-policy) for details on stored account information, usage records, and retention.
+
 ## Workflows
 
 Skills work on their own, but they also hand off to each other:
