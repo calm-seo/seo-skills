@@ -1,8 +1,8 @@
 {
   "name": "calmseo",
   "displayName": "CalmSEO",
-  "version": "1.2.1",
-  "description": "SEO skills for Claude Code backed by your real Google Search Console data and live SERPs: find your next SEO fix, Search Console reports, CTR title rewrites, content refreshes, cannibalization, indexing checks, keyword research, content briefs, competitor keyword gaps, and backlink gaps for link building. Installs the CalmSEO MCP server.",
+  "version": "1.2.2",
+  "description": "Find SEO opportunities using your Google Search Console data and live search results. Discover why traffic dropped, improve underperforming pages, research keywords, and uncover competitor gaps with 10 ready-to-use SEO skills.",
   "author": {
     "name": "CalmSEO",
     "url": "https://calmseo.com"
@@ -22,5 +22,7 @@
     "technical-seo",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://calmseo.com/privacy-policy"
+  "privacyPolicyUrl": "https://calmseo.com/privacy-policy",
+  "supportUrl": "https://calmseo.com/support",
+  "termsOfServiceUrl": "https://calmseo.com/terms-and-conditions"
 }

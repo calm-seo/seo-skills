@@ -36,7 +36,7 @@ Each skill is a plain Markdown `SKILL.md` that runs on the [CalmSEO MCP server](
 | [`competitor-keyword-gap`](skills/competitor-keyword-gap/SKILL.md) | Finds keywords a competitor ranks for that you do not, and the pages to build | 4 to 20 credits per competitor |
 | [`backlink-gap`](skills/backlink-gap/SKILL.md) | Finds sites that link to your competitors but not to you, qualifies them, and returns a prioritized link building prospect list | About 4 to 24 credits |
 
-New CalmSEO accounts start with 50 free trial credits, enough for two full `find-next-seo-fix` runs.
+New CalmSEO accounts start with 30 free trial credits, enough for one full `find-next-seo-fix` run.
 
 ## Install
 
